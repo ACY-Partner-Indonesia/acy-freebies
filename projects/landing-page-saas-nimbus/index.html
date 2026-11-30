@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nimbus - Kelola Tugas Tim Tanpa Ribet</title>
+    <meta
+      name="description"
+      content="Nimbus, aplikasi buat mengatur tugas tim. Produk fiktif, cuma contoh landing page."
+    />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Langsung ke isi halaman</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="#top" aria-label="Nimbus, beranda">
+          <svg viewBox="0 0 32 32" aria-hidden="true">
+            <rect width="32" height="32" rx="9" fill="var(--primary)" />
+            <path
+              d="M9 20.5a4 4 0 0 1 .8-7.9 5.5 5.5 0 0 1 10.6 1.2A3.5 3.5 0 0 1 21 20.5z"
+              fill="var(--on-primary)"
+            />
+          </svg>
+          Nimbus
+        </a>
+        <nav aria-label="Menu utama">
+          <button
+            id="menu-btn"
+            class="icon-btn"
+            type="button"
+            aria-expanded="false"
+            aria-controls="site-nav"
+            aria-label="Buka menu"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+          </button>
+          <div id="site-nav">
+            <ul>
+              <li><a href="#fitur">Fitur</a></li>
+              <li><a href="#cara-kerja">Cara kerja</a></li>
+              <li><a href="#harga">Harga</a></li>
+              <li><a href="#faq">FAQ</a></li>
+            </ul>
+          </div>
+        </nav>
+        <button
+          id="theme-btn"
+          class="icon-btn"
+          type="button"
+          aria-pressed="false"
+          aria-label="Ganti ke tema gelap"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" />
+          </svg>
+        </button>
+        <a class="btn cta-nav" href="#daftar">Coba gratis</a>
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero" id="top" aria-labelledby="h-hero">
+        <div class="wrap">
+          <div>
+            <p class="eyebrow">Atur tugas tim jadi gampang</p>
+            <h1 id="h-hero">Semua tugas tim, <span>rapi di satu tempat</span>.</h1>
+            <p class="lead">
+              Nimbus bantu tim kamu merencanakan, membagi, dan menyelesaikan pekerjaan, tanpa rapat
+              panjang cuma buat tanya progres.
+            </p>
+            <div class="actions">
+              <a class="btn" href="#daftar">Mulai gratis</a>
+              <a class="btn ghost" href="#cara-kerja">Lihat cara kerjanya</a>
+            </div>
+            <p class="note">
+              Nggak perlu kartu kredit, bisa berhenti kapan saja. (Produk fiktif, cuma contoh.)
+            </p>
+          </div>
+          <div
+            class="mock"
+            role="img"
+            aria-label="Contoh tampilan papan tugas Nimbus dengan tiga kolom: Rencana, Dikerjakan, Selesai"
+          >
+            <div class="mock-top"><i></i><i></i><i></i></div>
+            <div class="mock-body">
+              <div class="mock-side"><b></b><b></b><b></b><b></b></div>
+              <div class="cols">
+                <div class="col">
+                  <h4>Rencana</h4>
+                  <div class="card">Susun brief kampanye<em></em></div>
+                  <div class="card">Riset pengguna<em></em></div>
+                </div>
+                <div class="col">
+                  <h4>Dikerjakan</h4>
+                  <div class="card">Desain halaman harga<em></em></div>
+                </div>
+                <div class="col">
+                  <h4>Selesai</h4>
+                  <div class="card done">Rilis versi 1.2<em></em></div>
+                  <div class="card done">Perbaiki login<em></em></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="fitur" aria-labelledby="h-fitur">
+        <div class="wrap">
+          <div class="center">
+            <p class="eyebrow">Fitur</p>
+            <h2 id="h-fitur">Semua yang tim kamu butuhkan</h2>
+            <p class="lead">Simpel dan nggak bikin ribet, dari tugas harian sampai proyek besar.</p>
+          </div>
+          <div class="grid three" id="fitur-grid"></div>
+        </div>
+      </section>
+
+      <section id="cara-kerja" class="alt" aria-labelledby="h-cara">
+        <div class="wrap">
+          <div class="center">
+            <p class="eyebrow">Cara kerja</p>
+            <h2 id="h-cara">Mulai cuma tiga langkah</h2>
+          </div>
+          <ol class="steps">
+            <li>
+              <h3>Buat ruang kerja</h3>
+              <p>Daftar pakai email, kasih nama tim, lalu undang teman kerja lewat link.</p>
+            </li>
+            <li>
+              <h3>Tambah tugas</h3>
+              <p>
+                Catat tugasnya, tentukan batas waktu dan siapa yang mengerjakan. Cuma butuh beberapa
+                detik.
+              </p>
+            </li>
+            <li>
+              <h3>Pantau progresnya</h3>
+              <p>Cek papan tugas dan ringkasan mingguan, biar semua tahu sudah sampai mana.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="harga" aria-labelledby="h-harga">
+        <div class="wrap center">
+          <p class="eyebrow">Harga</p>
+          <h2 id="h-harga">Pilih paket yang pas buat tim kamu</h2>
+          <div class="toggle">
+            <span id="lbl-m">Bulanan</span>
+            <button
+              class="sw"
+              id="bill"
+              type="button"
+              role="switch"
+              aria-checked="false"
+              aria-label="Bayar tahunan"
+            ></button>
+            <span id="lbl-y">Tahunan <span class="badge">Hemat 20%</span></span>
+          </div>
+          <div class="grid three" id="plans"></div>
+          <p class="note">Harganya fiktif, dalam Rupiah per orang per bulan.</p>
+        </div>
+      </section>
+
+      <section id="faq" class="alt" aria-labelledby="h-faq">
+        <div class="wrap">
+          <div class="center">
+            <p class="eyebrow">FAQ</p>
+            <h2 id="h-faq">Yang sering ditanyakan</h2>
+          </div>
+          <div class="faq" id="faq-list"></div>
+        </div>
+      </section>
+
+      <section id="daftar" aria-labelledby="h-daftar">
+        <div class="wrap">
+          <div class="signup center">
+            <h2 id="h-daftar">Siap bikin kerjaan tim lebih rapi?</h2>
+            <p class="lead">Isi email kamu, nanti kami kabari begitu Nimbus bisa dicoba.</p>
+            <form id="form" novalidate>
+              <label for="email">Email <sup class="req">* wajib diisi</sup></label>
+              <div class="row">
+                <div class="f">
+                  <input
+                    id="email"
+                    name="email"
+                    type="email"
+                    autocomplete="email"
+                    placeholder="nama@perusahaan.id"
+                    required
+                    aria-required="true"
+                    aria-describedby="email-msg"
+                  />
+                </div>
+                <button class="btn" type="submit">Daftar</button>
+              </div>
+              <p id="email-msg" class="msg" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <p>&copy; <span id="year">2026</span> Nimbus. Produk fiktif, cuma contoh.</p>
+        <nav aria-label="Menu bawah">
+          <ul>
+            <li><a href="#fitur">Fitur</a></li>
+            <li><a href="#harga">Harga</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#top">Kembali ke atas</a></li>
+          </ul>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
